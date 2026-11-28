@@ -1,6 +1,8 @@
 
 # Hi, I'm Cassandra V. Garbosa! 👋
 
+![My Profile Photo](profile.jpg)
+
 ## About Me
 
 I am Cassandra V. Garbosa, a Bachelor of Science in Information Technology student at New Era University. I am interested in programming, web development, and database management. I enjoy learning new technologies, solving problems, and improving my technical skills through different projects and activities.
@@ -41,4 +43,4 @@ GSIS Village Elementary School
 
 ## You May Reach Me At
 
-- **Email:** YOUR_PERSONAL_EMAIL
+- **Email:** garbosacassandra16@gmail.com
