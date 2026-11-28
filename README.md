@@ -1,4 +1,3 @@
-
 # Hi, I'm Cassandra V. Garbosa! 👋
 
 ![My Profile Photo](profile.jpg)
