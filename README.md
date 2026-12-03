@@ -10,18 +10,6 @@ I am Cassandra V. Garbosa, a Bachelor of Science in Information Technology stude
 New Era University, Quezon City  
 2025 - Present
 
-**Senior High School - STEM**  
-New Era University, Quezon City  
-2023 - 2025
-
-**Junior High School**  
-Ismael Mathay Sr. High School  
-2019 - 2023
-
-**Elementary**  
-GSIS Village Elementary School  
-2013 - 2019
-
 ## Certifications
 
 - [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=C6497DDEBF316A7691B81A7D45AED3973F0F44D7F288139D3C7D7E347FDC7088)
