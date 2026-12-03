@@ -1,4 +1,4 @@
-# Hi, I'm Cassandra V. Garbosa! 
+# Hi, I'm Cassandra V. Garbosa!
 
 ## About Me
 
@@ -22,10 +22,12 @@ New Era University, Quezon City
 
 ## Skill Sets
 
-- **Programming:** Java, JavaScript, HTML
+- **Programming:** JavaScript, HTML
 - **Databases:** IBM DB2 Cloud, SQL Server
-- **Tools:** Lucidchart, Jaspersoft Studio, IntelliJ IDEA, Visual Studio
+- **Tools:** Lucidchart, Jaspersoft Studio, IntelliJ IDEA
 
 ## You May Reach Me At
 
+- **LinkedIn:** [Cassandra V. Garbosa](https://www.linkedin.com/in/cassandra-garbosa-14ab50453/)
 - **Email:** garbosacassandra16@gmail.com
+  
